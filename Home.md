@@ -1,6 +1,6 @@
 # About Get Done
 
-###Launch server by running `python -m StartSimpleHttpServer` on port 5000   
+###Launch server by running `python -m StartSimpleHttpServer` and going to http://localhost:8000/index.html 
    
 
 ***
